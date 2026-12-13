@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RPG-поединок</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <main>
+    <h1>RPG-поединок</h1>
+    <section id="battle-setup">
+      <h2>Бойцы (<span id="fighter-count">0</span>/6)</h2>
+      <div class="controls">
+        <select id="class-select" aria-label="Класс бойца">
+          <option value="Warrior">Воин</option>
+          <option value="Archer">Лучник</option>
+          <option value="Mage">Маг</option>
+          <option value="Dwarf">Гном</option>
+          <option value="Crossbowman">Арбалетчик</option>
+          <option value="Demiurge">Демиург</option>
+        </select>
+        <button id="add-fighter">Добавить</button>
+        <button id="random-team">Случайный состав</button>
+      </div>
+      <div id="roster"></div>
+      <button id="start-battle" disabled>Начать бой</button>
+    </section>
+    <section id="battlefield-section" class="hidden">
+      <h2>Раунд <span id="round-number">0</span></h2>
+      <div id="battlefield"></div>
+      <p id="battle-status" role="status"></p>
+      <button id="next-round">Следующий раунд</button>
+      <button id="new-battle" class="hidden">Новый бой</button>
+      <h2>Журнал боя</h2>
+      <ul id="battle-log" aria-live="polite"></ul>
+    </section>
+  </main>
+</body>
+</html>
